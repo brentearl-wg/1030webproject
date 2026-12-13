@@ -1,0 +1,105 @@
+/*
+  white: #FFFFFF
+  Dark Red (accent 1): #B22222
+  Dark Purple (accent 2): #6A0DAD
+*/
+
+h1, h2, h3 {
+  color: #B22222;
+}
+h1 {
+  text-align: center;
+}
+
+th, td {
+  border: outset #6A0DAD 5px;
+  padding: 10px;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+a{
+  color: #B22222;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #6A0DAD;
+}
+
+.txtcon {
+color: #FFFFFF;
+width: 520px;
+padding: 15px;
+background-color: #B22222;
+border: dashed #6A0DAD 10px;
+margin: 20px;
+}
+
+div{
+  background-color: #B22222;
+  width: 646px;
+  padding: 28px;
+  border: double 20px #6A0DAD;
+  margin: 40px;
+}
+body {
+  padding: 15px;
+}
+
+/*
+
+Set the text color on the headings to accent 1.
+Set the text-align property on the large heading so it is centered in the web page.
+Add borders on all the cells in the table. Remember this is set on the th and td elements only.
+set the border color to accent 2
+set the border style to whatever you want 
+set the border size to something other than default
+Add padding to the cells in the table to create space inside the borders.
+Set the collapse property so there are no gaps between the borders.  Remember this is set on the table only.
+Add style to the text links
+set the text color to accent 1
+set the font weight to bold
+remove the underline by setting text decoration to none
+Change the color of the text links on hover
+set the text color to accent 2 when the use hovers over the text link
+Add style to the paragraph in the Text Content section. This is to demonstrate all the parts of the CSS box model.
+add a class attribute to this p tag
+use a class selector for the style block so the style will be applied to just this one paragraph
+set the background color of the paragraph to accent 1
+set the text color to white
+set the width to a length of your choosing, this will determine how wide the content section is
+set the padding so it is big enough to be clearly seen, the four sides of padding can be the same or different
+set the border
+pick a style that is different than the border used in the table cells
+pick a width
+set the color to accent 2
+set the margin so it is big enough to be clearly seen, the four sides of margin can be the same or different
+Next we want to add style around the img in the Image Content section.  Before we do this we need to put the image in a container. We could use a p tag but instead let's learn about a new container, the div tag. A div is used often to contain other HTML elements. It looks like this:
+
+<div>  </div>
+
+The content is put inside the div tags. This is often multiple HTML elements. But in this case we only have one element, an img tag:
+
+ <div>
+<img ...>
+</div>
+
+Add div tags around the img tag in the Image Content section. 
+Add style to the div to demonstrate all the parts of the CSS box model.
+set the background color of the paragraph to accent 1
+set the width to the width of the image, 646
+set the padding so it is big enough to be clearly seen, the four sides of padding can be the same or different
+set the border
+pick a style that is different than the border used in the table cells and different than the border around the previous p element
+pick a width
+set the color to accent 2
+set the margin so it is big enough to be clearly seen, the four sides of margin can be the same or different
+Add padding to the body. This will move the content of the web page away from the edges.
+If you would like the text to be larger throughout the web page you can increase the font size in the body.
+Validate
+ 
+*/
