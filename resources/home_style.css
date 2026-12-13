@@ -1,0 +1,24 @@
+body {
+	background-color: burlywood;
+	margin: 20px;
+}
+table {
+	border: double 12px #FFFFFF;
+	border-collapse: collapse;
+	background-color: lightblue;
+	margin-left: 25px;
+
+}
+th, td {
+	border: dashed 5px #FF0000;
+	padding: 15px;
+}
+p {
+	color: darkviolet;
+}
+div {
+	text-align: center;
+}
+img.picture {
+	text-align: center;
+}
